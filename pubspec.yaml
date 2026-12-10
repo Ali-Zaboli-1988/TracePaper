@@ -1,0 +1,148 @@
+﻿name: tracepaper
+description: "Trace drawings and Persian calligraphy onto paper using your phone camera."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.2
+  image_picker: ^1.2.4
+  shared_preferences:
+  wakelock_plus:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: NotoNastaliq
+      fonts:
+        - asset: assets/fonts/NotoNastaliq.ttf
+    - family: Gulzar
+      fonts:
+        - asset: assets/fonts/Gulzar.ttf
+    - family: Mirza
+      fonts:
+        - asset: assets/fonts/Mirza.ttf
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri.ttf
+    - family: ScheherazadeNew
+      fonts:
+        - asset: assets/fonts/ScheherazadeNew.ttf
+    - family: Lateef
+      fonts:
+        - asset: assets/fonts/Lateef.ttf
+    - family: Harmattan
+      fonts:
+        - asset: assets/fonts/Harmattan.ttf
+    - family: Alkalami
+      fonts:
+        - asset: assets/fonts/Alkalami.ttf
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic.ttf
+    - family: MarkaziText
+      fonts:
+        - asset: assets/fonts/MarkaziText.ttf
+    - family: ArefRuqaa
+      fonts:
+        - asset: assets/fonts/ArefRuqaa.ttf
+    - family: ReemKufi
+      fonts:
+        - asset: assets/fonts/ReemKufi.ttf
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic.ttf
+    - family: Qahiri
+      fonts:
+        - asset: assets/fonts/Qahiri.ttf
+    - family: Lalezar
+      fonts:
+        - asset: assets/fonts/Lalezar.ttf
+    - family: Katibeh
+      fonts:
+        - asset: assets/fonts/Katibeh.ttf
+    - family: Rakkas
+      fonts:
+        - asset: assets/fonts/Rakkas.ttf
+    - family: Jomhuria
+      fonts:
+        - asset: assets/fonts/Jomhuria.ttf
+    - family: ElMessiri
+      fonts:
+        - asset: assets/fonts/ElMessiri.ttf
+    - family: Changa
+      fonts:
+        - asset: assets/fonts/Changa.ttf
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn.ttf
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal.ttf
+    - family: Almarai
+      fonts:
+        - asset: assets/fonts/Almarai.ttf
+    - family: Mada
+      fonts:
+        - asset: assets/fonts/Mada.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat.ttf
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay.ttf
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/Lobster.ttf
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico.ttf
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/DancingScript.ttf
+    - family: GreatVibes
+      fonts:
+        - asset: assets/fonts/GreatVibes.ttf
+    - family: BebasNeue
+      fonts:
+        - asset: assets/fonts/BebasNeue.ttf
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/Caveat.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald.ttf
+    - family: AmiriRegular
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+    - family: GulzarRegular
+      fonts:
+        - asset: assets/fonts/Gulzar-Regular.ttf
+    - family: IranNastaliq
+      fonts:
+        - asset: assets/fonts/IranNastaliq.ttf
+    - family: Markazi
+      fonts:
+        - asset: assets/fonts/Markazi.ttf
+    - family: PacificoRegular
+      fonts:
+        - asset: assets/fonts/Pacifico-Regular.ttf
+
